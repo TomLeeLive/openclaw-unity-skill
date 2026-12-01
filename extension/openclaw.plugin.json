@@ -2,6 +2,12 @@
   "id": "unity",
   "name": "Unity Bridge",
   "description": "Connect Unity Editor to OpenClaw AI assistant",
+  "contracts": {
+    "tools": [
+      "unity_execute",
+      "unity_sessions"
+    ]
+  },
   "configSchema": {
     "type": "object",
     "additionalProperties": false,

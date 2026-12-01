@@ -5,6 +5,23 @@ All notable changes to OpenClaw Unity Skill will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.8.1] - 2026-12-01
+
+### Fixed
+
+- **The manifest declares its tools.** `extension/openclaw.plugin.json` now has
+  `contracts.tools: ["unity_execute", "unity_sessions"]`. Current OpenClaw
+  releases refuse to register a tool the manifest does not declare
+  (`plugin must declare contracts.tools before registering agent tools`).
+  Same defect as reported for the Unreal skill
+  (TomLeeLive/openclaw-unreal-skill#1).
+
+### Added
+
+- `tests/manifest.test.mjs` fails when a tool registered in
+  `extension/index.ts` or the shipped bundle is missing from the manifest, or
+  the manifest lists one that is not registered.
+
 ## [1.8.0] - 2026-09-09
 
 ### Security

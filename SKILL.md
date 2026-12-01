@@ -1,6 +1,6 @@
 ---
 name: unity-plugin
-version: 1.8.0
+version: 1.8.1
 description: Control Unity Editor via OpenClaw Unity Plugin. Use for Unity game development tasks including scene management, GameObject/Component manipulation, debugging, input simulation, and Play mode control — including arbitrary C# execution (script.execute) and reflection-based editor calls, which can modify scenes, assets, and settings. Project-changing and destructive operations (delete, save, package install, code execution, input simulation) — and every project-registered custom tool, whatever its name reads like — are refused at runtime unless the operator starts the gateway with OPENCLAW_EDITOR_ALLOW_DESTRUCTIVE=1 and the call passes confirm: true; read-only built-in inspection needs neither, and dryRun: true previews any call without sending it. The local Editor bridge is authenticated with a per-launch token and serves 127.0.0.1 only. Use only in trusted local projects. Triggers on explicit Unity Editor requests like inspecting scenes, creating objects, taking screenshots, testing gameplay, or controlling the Editor.
 homepage: https://github.com/TomLeeLive/openclaw-unity-skill
 author: Tom Jaejoon Lee
